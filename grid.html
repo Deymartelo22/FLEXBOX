@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Grid - Deyanis Martelo</h1>
+
+<!-- ========================
+       GRID
+  ======================== -->
+
+    <!-- 16. GRID-TEMPLATE-COLUMNS -->
+    <section>
+        <h2>16. grid-template-columns</h2>
+        <p class="descripcion">Define 3 columnas con tamaños: 200px, 100px y 200px.</p>
+        <div class="caja grid-columns">
+            <div class="item">200px</div>
+            <div class="item">100px</div>
+            <div class="item">200px</div>
+        </div>
+    </section>
+
+    <!-- 17. GRID-TEMPLATE-ROWS -->
+    <section>
+        <h2>17. grid-template-rows</h2>
+        <p class="descripcion">La primera fila mide 80px y la segunda 120px.</p>
+        <div class="caja grid-rows">
+            <div class="item">Fila 1</div>
+            <div class="item">Fila 1</div>
+            <div class="item">Fila 1</div>
+            <div class="item">Fila 2</div>
+            <div class="item">Fila 2</div>
+            <div class="item">Fila 2</div>
+        </div>
+    </section>
+
+    <!-- 18. FR -->
+    <section>
+        <h2>18. fr (fracción)</h2>
+        <p class="descripcion">El del medio tiene 2fr, ocupa el doble de espacio que los otros.</p>
+        <div class="caja grid-fr">
+            <div class="item">1fr</div>
+            <div class="item">2fr</div>
+            <div class="item">1fr</div>
+        </div>
+    </section>
+
+    <!-- 19. GRID-GAP -->
+    <section>
+        <h2>19. gap (grid-gap)</h2>
+        <p class="descripcion">Espacio de 30px entre todas las celdas.</p>
+        <div class="caja grid-gap">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+            <div class="item">Item 5</div>
+            <div class="item">Item 6</div>
+        </div>
+    </section>
+
+    <!-- 20. GRID-COLUMN -->
+    <section>
+        <h2>20. grid-column</h2>
+        <p class="descripcion">El Item 1 ocupa las columnas 1 y 2 al mismo tiempo.</p>
+        <div class="caja grid-column">
+            <div class="item">Col 1 y 2</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+        </div>
+    </section>
+
+    <!-- 21. GRID-ROW -->
+    <section>
+        <h2>21. grid-row</h2>
+        <p class="descripcion">El Item 1 ocupa las filas 1 y 2 al mismo tiempo.</p>
+        <div class="caja grid-row">
+            <div class="item">Fila 1 y 2</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+            <div class="item">Item 5</div>
+        </div>
+    </section>
+
+    <!-- 22. REPEAT -->
+    <section>
+        <h2>22. repeat()</h2>
+        <p class="descripcion">repeat(4, 1fr) crea 4 columnas iguales sin repetir código.</p>
+        <div class="caja grid-repeat">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+        </div>
+    </section>
+
+    <!-- 23. AUTO-FILL -->
+    <section>
+        <h2>23. auto-fill</h2>
+        <p class="descripcion">Llena la fila con tantas columnas de mínimo 120px como quepan.</p>
+        <div class="caja grid-autofill">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+        </div>
+    </section>
+
+    <!-- 24. AUTO-FIT -->
+    <section>
+        <h2>24. auto-fit</h2>
+        <p class="descripcion">Igual que auto-fill pero estira los items para llenar el espacio.</p>
+        <div class="caja grid-autofit">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+        </div>
+    </section>
+
+    <!-- 25. JUSTIFY-CONTENT EN GRID -->
+    <section>
+        <h2>25. justify-content en grid</h2>
+        <p class="descripcion">Las columnas se centran horizontalmente dentro del contenedor.</p>
+        <div class="caja grid-justify">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+        </div>
+    </section>
+
+    <!-- 26. ALIGN-ITEMS EN GRID -->
+    <section>
+        <h2>26. align-items en grid</h2>
+        <p class="descripcion">Los items se centran verticalmente dentro de su celda.</p>
+        <div class="caja grid-align">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+        </div>
+    </section>
+
+    <!-- 27. GRID-TEMPLATE-AREAS -->
+    <section>
+        <h2>27. grid-template-areas</h2>
+        <p class="descripcion">Nombra zonas del grid como un mapa: header, sidebar, contenido, aside y footer.</p>
+        <div class="caja grid-areas">
+            <div class="area-header">Header</div>
+            <div class="area-sidebar">Sidebar</div>
+            <div class="area-contenido">Contenido</div>
+            <div class="area-aside">Aside</div>
+            <div class="area-footer">Footer</div>
+        </div>
+    </section>
+
+</body>
+
+</html>
+    </script>
+
+</body>
+
+</html>

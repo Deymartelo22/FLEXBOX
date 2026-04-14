@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox y Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-shell">
+    <header class="page-header">
+        <div>
+            <h1>Explora Flexbox y Grid</h1>
+            <p class="descripcion">Colores marinos, diseño elegante y botones para alternar entre las dos secciones en una sola página.</p>
+        </div>
+        <div class="page-controls">
+            <button class="toggle-button active" data-target="flexbox-view">Flexbox</button>
+            <button class="toggle-button" data-target="grid-view">Grid</button>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <div class="demo-panel active" id="flexbox-view">
+            <!-- ========================
+                 FLEXBOX
+            ======================== -->
+
+            <!-- 1. ROW -->
+            <section>
+                <h2>1. flex-direction: row</h2>
+                <p class="descripcion">Los items se colocan en fila de izquierda a derecha.</p>
+                <div class="caja flex-row">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 2. ROW REVERSE -->
+            <section>
+                <h2>2. flex-direction: row-reverse</h2>
+                <p class="descripcion">Los items se colocan en fila de derecha a izquierda.</p>
+                <div class="caja flex-row-reverse">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 3. COLUMN -->
+            <section>
+                <h2>3. flex-direction: column</h2>
+                <p class="descripcion">Los items se colocan en columna de arriba a abajo.</p>
+                <div class="caja flex-column">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 4. COLUMN REVERSE -->
+            <section>
+                <h2>4. flex-direction: column-reverse</h2>
+                <p class="descripcion">Los items se colocan en columna de abajo a arriba.</p>
+                <div class="caja flex-column-reverse">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 5. JUSTIFY-CONTENT -->
+            <section>
+                <h2>5. justify-content: space-between</h2>
+                <p class="descripcion">Distribuye los items con espacio igual entre ellos.</p>
+                <div class="caja flex-justify">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 6. ALIGN-ITEMS -->
+            <section>
+                <h2>6. align-items: center</h2>
+                <p class="descripcion">Centra los items verticalmente dentro del contenedor.</p>
+                <div class="caja flex-align">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 7. ORDER -->
+            <section>
+                <h2>7. order</h2>
+                <p class="descripcion">Cambia el orden visual. En el HTML son 1,2,3 pero se ven como 2,3,1.</p>
+                <div class="caja flex-order">
+                    <div class="item">Item 1 (order:3)</div>
+                    <div class="item">Item 2 (order:1)</div>
+                    <div class="item">Item 3 (order:2)</div>
+                </div>
+            </section>
+
+            <!-- 8. FLEX-GROW -->
+            <section>
+                <h2>8. flex-grow</h2>
+                <p class="descripcion">El Item 2 tiene flex-grow:2, crece el doble que los otros.</p>
+                <div class="caja flex-grow">
+                    <div class="item">grow:1</div>
+                    <div class="item">grow:2</div>
+                    <div class="item">grow:1</div>
+                </div>
+            </section>
+
+            <!-- 9. FLEX-SHRINK -->
+            <section>
+                <h2>9. flex-shrink</h2>
+                <p class="descripcion">El Item 2 tiene flex-shrink:3, se encoge 3 veces más rápido.</p>
+                <div class="caja flex-shrink">
+                    <div class="item">shrink:1</div>
+                    <div class="item">shrink:3</div>
+                    <div class="item">shrink:1</div>
+                </div>
+            </section>
+
+            <!-- 10. FLEX-BASIS -->
+            <section>
+                <h2>10. flex-basis</h2>
+                <p class="descripcion">Define el tamaño inicial de cada item antes de crecer o encogerse.</p>
+                <div class="caja flex-basis">
+                    <div class="item">basis:100px</div>
+                    <div class="item">basis:200px</div>
+                    <div class="item">basis:150px</div>
+                </div>
+            </section>
+
+            <!-- 11. NOWRAP -->
+            <section>
+                <h2>11. flex-wrap: nowrap</h2>
+                <p class="descripcion">Los items no bajan de línea aunque no quepan, se comprimen.</p>
+                <div class="caja flex-nowrap">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                    <div class="item">Item 5</div>
+                    <div class="item">Item 6</div>
+                </div>
+            </section>
+
+            <!-- 12. WRAP -->
+            <section>
+                <h2>12. flex-wrap: wrap</h2>
+                <p class="descripcion">Los items bajan a la siguiente línea si no caben.</p>
+                <div class="caja flex-wrap">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                    <div class="item">Item 5</div>
+                    <div class="item">Item 6</div>
+                </div>
+            </section>
+
+            <!-- 13. WRAP REVERSE -->
+            <section>
+                <h2>13. flex-wrap: wrap-reverse</h2>
+                <p class="descripcion">Los items bajan a otra línea pero en orden inverso.</p>
+                <div class="caja flex-wrap-reverse">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                    <div class="item">Item 5</div>
+                    <div class="item">Item 6</div>
+                </div>
+            </section>
+
+            <!-- 14. ALIGN-SELF -->
+            <section>
+                <h2>14. align-self</h2>
+                <p class="descripcion">Cada item se alinea individualmente: arriba, centro y abajo.</p>
+                <div class="caja flex-align-self">
+                    <div class="item">flex-start</div>
+                    <div class="item">center</div>
+                    <div class="item">flex-end</div>
+                </div>
+            </section>
+
+            <!-- 15. ALIGN-CONTENT -->
+            <section>
+                <h2>15. align-content: space-between</h2>
+                <p class="descripcion">Distribuye las filas verticalmente cuando hay wrap.</p>
+                <div class="caja flex-align-content">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                    <div class="item">Item 5</div>
+                    <div class="item">Item 6</div>
+                </div>
+            </section>
+        </div>
+
+        <div class="demo-panel" id="grid-view">
+            <!-- ========================
+                 GRID
+            ======================== -->
+
+            <!-- 16. GRID-TEMPLATE-COLUMNS -->
+            <section>
+                <h2>16. grid-template-columns</h2>
+                <p class="descripcion">Define 3 columnas con tamaños: 200px, 100px y 200px.</p>
+                <div class="caja grid-columns">
+                    <div class="item">200px</div>
+                    <div class="item">100px</div>
+                    <div class="item">200px</div>
+                </div>
+            </section>
+
+            <!-- 17. GRID-TEMPLATE-ROWS -->
+            <section>
+                <h2>17. grid-template-rows</h2>
+                <p class="descripcion">La primera fila mide 80px y la segunda 120px.</p>
+                <div class="caja grid-rows">
+                    <div class="item">Fila 1</div>
+                    <div class="item">Fila 1</div>
+                    <div class="item">Fila 1</div>
+                    <div class="item">Fila 2</div>
+                    <div class="item">Fila 2</div>
+                    <div class="item">Fila 2</div>
+                </div>
+            </section>
+
+            <!-- 18. FR -->
+            <section>
+                <h2>18. fr (fracción)</h2>
+                <p class="descripcion">El del medio tiene 2fr, ocupa el doble de espacio que los otros.</p>
+                <div class="caja grid-fr">
+                    <div class="item">1fr</div>
+                    <div class="item">2fr</div>
+                    <div class="item">1fr</div>
+                </div>
+            </section>
+
+            <!-- 19. GRID-GAP -->
+            <section>
+                <h2>19. gap (grid-gap)</h2>
+                <p class="descripcion">Espacio de 30px entre todas las celdas.</p>
+                <div class="caja grid-gap">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                    <div class="item">Item 5</div>
+                    <div class="item">Item 6</div>
+                </div>
+            </section>
+
+            <!-- 20. GRID-COLUMN -->
+            <section>
+                <h2>20. grid-column</h2>
+                <p class="descripcion">El Item 1 ocupa las columnas 1 y 2 al mismo tiempo.</p>
+                <div class="caja grid-column">
+                    <div class="item">Col 1 y 2</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                </div>
+            </section>
+
+            <!-- 21. GRID-ROW -->
+            <section>
+                <h2>21. grid-row</h2>
+                <p class="descripcion">El Item 1 ocupa las filas 1 y 2 al mismo tiempo.</p>
+                <div class="caja grid-row">
+                    <div class="item">Fila 1 y 2</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                    <div class="item">Item 5</div>
+                </div>
+            </section>
+
+            <!-- 22. REPEAT -->
+            <section>
+                <h2>22. repeat()</h2>
+                <p class="descripcion">repeat(4, 1fr) crea 4 columnas iguales sin repetir código.</p>
+                <div class="caja grid-repeat">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                </div>
+            </section>
+
+            <!-- 23. AUTO-FILL -->
+            <section>
+                <h2>23. auto-fill</h2>
+                <p class="descripcion">Llena la fila con tantas columnas de mínimo 120px como quepan.</p>
+                <div class="caja grid-autofill">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                </div>
+            </section>
+
+            <!-- 24. AUTO-FIT -->
+            <section>
+                <h2>24. auto-fit</h2>
+                <p class="descripcion">Igual que auto-fill pero estira los items para llenar el espacio.</p>
+                <div class="caja grid-autofit">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                    <div class="item">Item 4</div>
+                </div>
+            </section>
+
+            <!-- 25. JUSTIFY-CONTENT EN GRID -->
+            <section>
+                <h2>25. justify-content en grid</h2>
+                <p class="descripcion">Las columnas se centran horizontalmente dentro del contenedor.</p>
+                <div class="caja grid-justify">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 26. ALIGN-ITEMS EN GRID -->
+            <section>
+                <h2>26. align-items en grid</h2>
+                <p class="descripcion">Los items se centran verticalmente dentro de su celda.</p>
+                <div class="caja grid-align">
+                    <div class="item">Item 1</div>
+                    <div class="item">Item 2</div>
+                    <div class="item">Item 3</div>
+                </div>
+            </section>
+
+            <!-- 27. GRID-TEMPLATE-AREAS -->
+            <section>
+                <h2>27. grid-template-areas</h2>
+                <p class="descripcion">Nombra zonas del grid como un mapa: header, sidebar, contenido, aside y footer.</p>
+                <div class="caja grid-areas">
+                    <div class="area-header">Header</div>
+                    <div class="area-sidebar">Sidebar</div>
+                    <div class="area-contenido">Contenido</div>
+                    <div class="area-aside">Aside</div>
+                    <div class="area-footer">Footer</div>
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+
+<script>
+    document.querySelectorAll('.toggle-button').forEach(button => {
+        button.addEventListener('click', () => {
+            document.querySelectorAll('.toggle-button').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.demo-panel').forEach(panel => panel.classList.remove('active'));
+            button.classList.add('active');
+            document.getElementById(button.dataset.target).classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    });
+</script>
+
+</body>
+</html>
